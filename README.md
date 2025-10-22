@@ -278,16 +278,14 @@ The project includes comprehensive tests for:
 
 ## Roadmap
 
-- [x] **Iteration 1**: Foundation & Environment Detection
-- [x] **Iteration 1.5**: Node Mapping System & Testing Infrastructure
-- [ ] **Iteration 2**: Basic Messaging
-- [ ] **Iteration 3**: Actions & Lifecycle
-- [ ] **Iteration 4**: Storage Operations
-- [ ] **Iteration 5**: Canvas Operations
-- [ ] **Iteration 6**: History Operations
-- [ ] **Iteration 7**: OpenNode Mappers
-- [ ] **Iteration 8**: Text Support
-- [ ] **Iteration 9**: Hierarchy Operations
-- [ ] **Iteration 10**: Comprehensive Testing
-- [ ] **Iteration 11**: UI Component Migration
-- [ ] **Iteration 12**: Cleanup & Documentation
+- [x] **Version 0.1.0**: Foundation & Environment Detection
+- [x] **Version 0.1.1**: Node Mapping System & Testing Infrastructure
+- [ ] **Version 0.2.0**: Basic Messaging
+- [ ] **Version 0.3.0**: Actions & Lifecycle
+- [ ] **Version 0.4.0**: Storage Operations
+- [ ] **Version 0.5.0**: Canvas Operations
+- [ ] **Version 0.6.0**: History Operations
+- [ ] **Version 0.7.0**: OpenNode Mappers
+- [ ] **Version 0.8.0**: Text Support
+- [ ] **Version 0.9.0**: Hierarchy Operations
+- [ ] **Version 0.9.1**: Cleanup & Documentation
