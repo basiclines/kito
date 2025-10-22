@@ -1,6 +1,6 @@
 # Kito
 
-A unified API for Figma, Penpot and Framer plugin development.
+Kito is a multi-editor plugin architecture for Figma, Penpot, and Framer — built to unify how plugins are developed across the design ecosystem. Write your plugin once. Run it everywhere. Open, modular, and built for the next generation of design tools.
 
 ## Overview
 
